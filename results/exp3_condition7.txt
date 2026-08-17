@@ -1,0 +1,18 @@
+Condition (7) check for each (K, T, c)
+============================================================
+
+Condition (7):  Delta*x/(c+x) + sqrt(2 ln T / (c+x)) > sqrt(2 ln T / c)
+                for all x = 1, ..., T - K*c
+
+K=2, T=500, c=68: condition(7) holds for all x = True  (first fail at x=N/A)
+K=2, T=1000, c=109: condition(7) holds for all x = True  (first fail at x=N/A)
+K=2, T=5000, c=324: condition(7) holds for all x = True  (first fail at x=N/A)
+K=3, T=500, c=53: condition(7) holds for all x = True  (first fail at x=N/A)
+K=3, T=1000, c=84: condition(7) holds for all x = True  (first fail at x=N/A)
+K=3, T=5000, c=250: condition(7) holds for all x = True  (first fail at x=N/A)
+K=5, T=500, c=39: condition(7) holds for all x = True  (first fail at x=N/A)
+K=5, T=1000, c=62: condition(7) holds for all x = True  (first fail at x=N/A)
+K=5, T=5000, c=181: condition(7) holds for all x = True  (first fail at x=N/A)
+K=10, T=500, c=26: condition(7) holds for all x = True  (first fail at x=N/A)
+K=10, T=1000, c=41: condition(7) holds for all x = True  (first fail at x=N/A)
+K=10, T=5000, c=118: condition(7) holds for all x = True  (first fail at x=N/A)
